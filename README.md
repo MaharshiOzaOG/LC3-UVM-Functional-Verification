@@ -9,8 +9,7 @@ A single-page, clickable map of the pipeline and the UVMF bench: stages, wires, 
 - **[Open the explorer in your browser](https://htmlpreview.github.io/?https://github.com/MaharshiOzaOG/LC3-UVM-Functional-Verification/blob/claude/project-thread-mzh0fk/docs/lc3_uvmf_explorer.html)** (no download needed)
 - File: [`docs/lc3_uvmf_explorer.html`](docs/lc3_uvmf_explorer.html)
 
-The preview link points at the `claude/project-thread-mzh0fk` branch. After the pull request merges, change `claude/project-thread-mzh0fk` in the link to `main`.
-If you enable GitHub Pages (Settings > Pages > deploy from `main`, folder `/docs`), the page will also be served at `https://maharshiozaog.github.io/LC3-UVM-Functional-Verification/lc3_uvmf_explorer.html`.
+This page lives on the `claude/project-thread-mzh0fk` branch and is not merged into `main`, so the link above points at that branch.
 
 ## Layout
 
