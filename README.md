@@ -4,7 +4,7 @@ UVMF-based verification of a pipelined LC3 processor (ECE 748 project).
 
 ## Interactive explorer
 
-A single-page, clickable map of the pipeline and the UVMF bench: stages, wires, agents, predictors, scoreboards, tests, an instruction decoder and a cycle-by-cycle stepper.
+A single-page map of the UVMF testbench only (no design internals): how the DUT is wired to the agents, how tests and sequences work, how each stage is checked, plus a browsable summary and code for every testbench file.
 
 - **[Open the explorer in your browser](https://htmlpreview.github.io/?https://github.com/MaharshiOzaOG/LC3-UVM-Functional-Verification/blob/claude/project-thread-mzh0fk/docs/lc3_uvmf_explorer.html)** (no download needed)
 - File: [`docs/lc3_uvmf_explorer.html`](docs/lc3_uvmf_explorer.html)
